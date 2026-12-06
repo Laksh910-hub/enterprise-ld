@@ -1,0 +1,12 @@
+{
+  "doc_id": "DOC-KT-0007",
+  "doc_type": "kt_notes",
+  "employee_id": "E-1001",
+  "case_id": "case-1-onboarding",
+  "content": "For the weekly reporting pack, reconcile invoice totals against the close register. Flag unexplained differences in the variance tab before the Wednesday review.",
+  "reconciliation": {
+    "status": "reconciled",
+    "matched_jd_responsibility": "own weekly reporting pack",
+    "maps_to_jd": true
+  }
+}

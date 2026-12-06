@@ -1,0 +1,12 @@
+{
+  "doc_id": "DOC-MTG-0012",
+  "doc_type": "meeting_notes",
+  "employee_id": "E-1001",
+  "case_id": "case-1-onboarding",
+  "content": "Every Friday, send stakeholders a short email with variances and blockers. The reporting pack is a separate deliverable. Recreate the prior filters in InsightHub when the saved view drops older business units.",
+  "reconciliation": {
+    "status": "unmatched",
+    "matched_jd_responsibility": null,
+    "maps_to_jd": false
+  }
+}

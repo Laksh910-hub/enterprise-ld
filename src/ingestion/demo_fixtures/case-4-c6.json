@@ -1,0 +1,14 @@
+{
+  "record_id": "case-4-malformed",
+  "source": "data/raw/profiles/case-4.json",
+  "evaluated_at": "2026-12-07T09:05:00Z",
+  "gate_results": [
+    {"gate": "schema", "status": "pass", "reason_codes": []},
+    {"gate": "version_freshness", "status": "fail", "reason_codes": ["VERSION_MISSING"]},
+    {"gate": "consistency", "status": "fail", "reason_codes": ["FEEDBACK_CONTRADICTION"]},
+    {"gate": "feed_presence", "status": "fail", "reason_codes": ["FEED_MISSING"]},
+    {"gate": "pii", "status": "masked_and_flagged", "reason_codes": ["PII_EMAIL", "PII_PHONE", "PII_AADHAAR"], "masked_fields": ["evidence.interview_feedback.positives[0]"]}
+  ],
+  "final": "quarantine",
+  "fallback_action": "notify_ld_partner_manual_review"
+}

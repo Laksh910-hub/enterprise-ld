@@ -1,0 +1,102 @@
+{
+  "case_id": "case-1-onboarding",
+  "track": "onboarding",
+  "employee_id": "E-1001",
+  "as_of_date": "2026-12-07",
+  "jd": {
+    "role_title": "Data Analyst — Enterprise Reporting",
+    "jd_version": "JD-DA-2026.3",
+    "required_skills": [
+      {
+        "skill": "sql",
+        "min_level": 4,
+        "criticality": 1.0
+      },
+      {
+        "skill": "python",
+        "min_level": 3,
+        "criticality": 1.0
+      },
+      {
+        "skill": "dbt",
+        "min_level": 2,
+        "criticality": 0.6
+      },
+      {
+        "skill": "dashboarding",
+        "min_level": 2,
+        "criticality": 0.6
+      }
+    ],
+    "responsibilities": [
+      "own weekly reporting pack",
+      "maintain dbt models",
+      "ad-hoc stakeholder analysis"
+    ]
+  },
+  "evidence": {
+    "resume_skills": [
+      {
+        "skill": "sql",
+        "level": 3
+      },
+      {
+        "skill": "python",
+        "level": 3
+      },
+      {
+        "skill": "r",
+        "level": 2
+      },
+      {
+        "skill": "excel",
+        "level": 4
+      },
+      {
+        "skill": "airflow",
+        "level": 2
+      },
+      {
+        "skill": "stakeholder_mgmt",
+        "level": 2
+      },
+      {
+        "skill": "bigquery",
+        "level": 1
+      }
+    ],
+    "interview_feedback": {
+      "positives": [
+        "strong SQL fundamentals",
+        "clear communication"
+      ],
+      "improvements": [
+        {
+          "area": "dbt",
+          "severity": 4
+        },
+        {
+          "area": "stakeholder_mgmt",
+          "severity": 2
+        }
+      ],
+      "overall_recommendation": "hire"
+    },
+    "week1_unsaid": [
+      {
+        "note": "Team lives in legacy BI tool 'InsightHub' — not in any JD",
+        "severity": 3,
+        "maps_to_jd": false
+      },
+      {
+        "note": "Informal Friday stakeholder email pack expected",
+        "severity": 2,
+        "maps_to_jd": false
+      }
+    ],
+    "appraisals": [],
+    "feedback_360": [],
+    "current_stack": [],
+    "poc_brief": null
+  }
+}

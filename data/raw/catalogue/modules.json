@@ -1,0 +1,238 @@
+[
+  {
+    "module_id": "MOD-DBT-01",
+    "title": "dbt Fundamentals: Models, Tests, Docs",
+    "skills": [
+      {
+        "skill": "dbt",
+        "level_gain": 2
+      }
+    ],
+    "prerequisites": [],
+    "duration_hours": 8,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-HANDSON"
+  },
+  {
+    "module_id": "MOD-SQL-01",
+    "title": "SQL Reporting: Windows and Reconciliation Joins",
+    "skills": [
+      {
+        "skill": "sql",
+        "level_gain": 1
+      }
+    ],
+    "prerequisites": [],
+    "duration_hours": 4,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-HANDSON"
+  },
+  {
+    "module_id": "MOD-PY-01",
+    "title": "Python for Repeatable Report Checks",
+    "skills": [
+      {
+        "skill": "python",
+        "level_gain": 2
+      }
+    ],
+    "prerequisites": [],
+    "duration_hours": 5,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-HANDSON"
+  },
+  {
+    "module_id": "MOD-DASH-01",
+    "title": "Dashboarding: KPI Layout and Validation",
+    "skills": [
+      {
+        "skill": "dashboarding",
+        "level_gain": 2
+      }
+    ],
+    "prerequisites": [],
+    "duration_hours": 4,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-HANDSON"
+  },
+  {
+    "module_id": "MOD-DASH-02",
+    "title": "Dashboarding: Guided Stakeholder Walkthrough",
+    "skills": [
+      {
+        "skill": "dashboarding",
+        "level_gain": 1
+      }
+    ],
+    "prerequisites": [
+      "MOD-DASH-01"
+    ],
+    "duration_hours": 6,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-DEMO"
+  },
+  {
+    "module_id": "MOD-AIR-01",
+    "title": "Airflow Recovery and Backfill Lab",
+    "skills": [
+      {
+        "skill": "airflow",
+        "level_gain": 2
+      }
+    ],
+    "prerequisites": [],
+    "duration_hours": 6,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-HANDSON"
+  },
+  {
+    "module_id": "MOD-SYS-01",
+    "title": "System Design: Pipeline Reliability Trade-offs",
+    "skills": [
+      {
+        "skill": "system_design",
+        "level_gain": 2
+      }
+    ],
+    "prerequisites": [],
+    "duration_hours": 6,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-HANDSON"
+  },
+  {
+    "module_id": "MOD-PEOPLE-01",
+    "title": "People Management: Delegation and Check-ins",
+    "skills": [
+      {
+        "skill": "people_mgmt",
+        "level_gain": 2
+      }
+    ],
+    "prerequisites": [],
+    "duration_hours": 4,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-REVIEW"
+  },
+  {
+    "module_id": "MOD-MENTOR-01",
+    "title": "Mentoring: Feedback and Pairing Practice",
+    "skills": [
+      {
+        "skill": "mentoring",
+        "level_gain": 2
+      }
+    ],
+    "prerequisites": [],
+    "duration_hours": 6,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-DEMO"
+  },
+  {
+    "module_id": "MOD-MENTOR-02",
+    "title": "Mentoring: Facilitating a Handoff Review",
+    "skills": [
+      {
+        "skill": "mentoring",
+        "level_gain": 1
+      }
+    ],
+    "prerequisites": [
+      "MOD-MENTOR-01"
+    ],
+    "duration_hours": 4,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-REVIEW"
+  },
+  {
+    "module_id": "MOD-GCP-01",
+    "title": "GCP Data Lab: Projects, IAM and Budgets",
+    "skills": [
+      {
+        "skill": "gcp",
+        "level_gain": 2
+      }
+    ],
+    "prerequisites": [],
+    "duration_hours": 4,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-HANDSON"
+  },
+  {
+    "module_id": "MOD-BQ-01",
+    "title": "BigQuery: Partitioning and Cost-Aware Queries",
+    "skills": [
+      {
+        "skill": "bigquery",
+        "level_gain": 3
+      }
+    ],
+    "prerequisites": [
+      "MOD-GCP-01"
+    ],
+    "duration_hours": 6,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-HANDSON"
+  },
+  {
+    "module_id": "MOD-DBT-02",
+    "title": "dbt on BigQuery: Customer Identity Models",
+    "skills": [
+      {
+        "skill": "dbt",
+        "level_gain": 3
+      }
+    ],
+    "prerequisites": [
+      "MOD-BQ-01"
+    ],
+    "duration_hours": 8,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-DEMO"
+  },
+  {
+    "module_id": "MOD-AIR-02",
+    "title": "Airflow: Multi-Team Incident Simulation",
+    "skills": [
+      {
+        "skill": "airflow",
+        "level_gain": 1
+      }
+    ],
+    "prerequisites": [
+      "MOD-AIR-01"
+    ],
+    "duration_hours": 6,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-DEMO"
+  },
+  {
+    "module_id": "MOD-SYS-02",
+    "title": "System Design: Architecture Review Board",
+    "skills": [
+      {
+        "skill": "system_design",
+        "level_gain": 1
+      }
+    ],
+    "prerequisites": [
+      "MOD-AIR-02"
+    ],
+    "duration_hours": 8,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-REVIEW"
+  },
+  {
+    "module_id": "MOD-SPARK-01",
+    "title": "Spark: Diagnosing Shuffle and Skew",
+    "skills": [
+      {
+        "skill": "spark",
+        "level_gain": 2
+      }
+    ],
+    "prerequisites": [],
+    "duration_hours": 6,
+    "modality": "self-paced + lab",
+    "eval_template_id": "RUB-HANDSON"
+  }
+]

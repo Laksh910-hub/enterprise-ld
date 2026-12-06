@@ -1,0 +1,216 @@
+# C1–C5 source shapes. Provenance is attached from the C16 ingest audit.
+$schema: https://json-schema.org/draft/2020-12/schema
+$defs:
+  text: {type: string, minLength: 1}
+  date: {type: string, format: date}
+  employee_id: {type: string, pattern: '^E-[0-9]+$'}
+  case_id: {type: string, pattern: '^case-[0-9]+-[a-z0-9-]+$'}
+  text_list: {type: array, items: {$ref: '#/$defs/text'}}
+  skill:
+    enum: [python, sql, dbt, dashboarding, excel, r, spark, airflow, gcp, aws, docker,
+           kubernetes, backend_api, system_design, cost_optimization, people_mgmt,
+           stakeholder_mgmt, mentoring, bigquery, redshift]
+  skills: {type: array, items: {$ref: '#/$defs/skill'}}
+  level: {type: integer, minimum: 1, maximum: 5}
+  fraction: {type: number, minimum: 0, maximum: 1}
+  rubric_id: {type: string, pattern: '^RUB-[A-Z]+$'}
+  module_id: {type: string, pattern: '^MOD-[A-Z0-9]+-[0-9]+$'}
+  provenance:
+    type: object
+    additionalProperties: false
+    required: [source_file, ingested_at, source_sha256]
+    properties:
+      source_file: {$ref: '#/$defs/text'}
+      ingested_at: {type: string, format: date-time}
+      source_sha256: {type: string, pattern: '^[0-9a-f]{64}$'}
+  jd:
+    type: object
+    additionalProperties: false
+    required: [role_title, jd_version, required_skills, responsibilities]
+    properties:
+      role_title: {$ref: '#/$defs/text'}
+      jd_version: {type: [string, 'null']}
+      required_skills:
+        type: array
+        items:
+          type: object
+          additionalProperties: false
+          required: [skill, min_level, criticality]
+          properties:
+            skill: {$ref: '#/$defs/skill'}
+            min_level: {$ref: '#/$defs/level'}
+            criticality: {$ref: '#/$defs/fraction'}
+      responsibilities: {$ref: '#/$defs/text_list'}
+  profile:
+    type: object
+    additionalProperties: false
+    required: [case_id, track, employee_id, as_of_date, jd, evidence]
+    properties:
+      case_id: {$ref: '#/$defs/case_id'}
+      track: {enum: [onboarding, promotion, poc_shift]}
+      employee_id: {$ref: '#/$defs/employee_id'}
+      as_of_date: {$ref: '#/$defs/date'}
+      jd: {$ref: '#/$defs/jd'}
+      evidence:
+        type: object
+        additionalProperties: false
+        required: [resume_skills, interview_feedback, week1_unsaid, appraisals, feedback_360,
+                   current_stack, poc_brief]
+        properties:
+          resume_skills:
+            type: array
+            items:
+              type: object
+              additionalProperties: false
+              required: [skill, level]
+              properties:
+                skill: {$ref: '#/$defs/skill'}
+                level: {$ref: '#/$defs/level'}
+          interview_feedback:
+            type: object
+            additionalProperties: false
+            required: [positives, improvements, overall_recommendation]
+            properties:
+              positives: {$ref: '#/$defs/text_list'}
+              improvements:
+                type: array
+                items:
+                  type: object
+                  additionalProperties: false
+                  required: [area, severity]
+                  properties:
+                    area: {$ref: '#/$defs/text'}
+                    severity: {$ref: '#/$defs/level'}
+              overall_recommendation: {type: [string, 'null']}
+          week1_unsaid:
+            type: array
+            items:
+              type: object
+              additionalProperties: false
+              required: [note, severity, maps_to_jd]
+              properties:
+                note: {$ref: '#/$defs/text'}
+                severity: {$ref: '#/$defs/level'}
+                maps_to_jd: {type: boolean}
+          appraisals:
+            type: array
+            items:
+              type: object
+              additionalProperties: false
+              required: [cycle, rating_1to5, strengths, areas, as_of_date]
+              properties:
+                cycle: {$ref: '#/$defs/text'}
+                rating_1to5: {$ref: '#/$defs/level'}
+                strengths: {$ref: '#/$defs/text_list'}
+                areas: {$ref: '#/$defs/text_list'}
+                as_of_date: {$ref: '#/$defs/date'}
+          feedback_360:
+            type: array
+            items:
+              type: object
+              additionalProperties: false
+              required: [source_role, area, sentiment_1to5, as_of_date]
+              properties:
+                source_role: {$ref: '#/$defs/text'}
+                area: {$ref: '#/$defs/text'}
+                sentiment_1to5: {$ref: '#/$defs/level'}
+                as_of_date: {$ref: '#/$defs/date'}
+          current_stack: {$ref: '#/$defs/skills'}
+          current_role_jd: {$ref: '#/$defs/jd'}
+          poc_brief:
+            type: [object, 'null']
+            additionalProperties: false
+            required: [title, target_platform_skills, deadline_date, summary]
+            properties:
+              title: {$ref: '#/$defs/text'}
+              target_platform_skills: {$ref: '#/$defs/skills'}
+              deadline_date: {$ref: '#/$defs/date'}
+              summary: {$ref: '#/$defs/text'}
+      provenance: {$ref: '#/$defs/provenance'}
+  module:
+    type: object
+    additionalProperties: false
+    required: [module_id, title, skills, prerequisites, duration_hours, modality, eval_template_id]
+    properties:
+      module_id: {$ref: '#/$defs/module_id'}
+      title: {$ref: '#/$defs/text'}
+      skills:
+        type: array
+        minItems: 1
+        items:
+          type: object
+          additionalProperties: false
+          required: [skill, level_gain]
+          properties:
+            skill: {$ref: '#/$defs/skill'}
+            level_gain: {$ref: '#/$defs/level'}
+      prerequisites: {type: array, items: {$ref: '#/$defs/module_id'}}
+      duration_hours: {type: number, minimum: 4, maximum: 16}
+      modality: {$ref: '#/$defs/text'}
+      eval_template_id: {$ref: '#/$defs/rubric_id'}
+      provenance: {$ref: '#/$defs/provenance'}
+  rubric:
+    type: object
+    additionalProperties: false
+    required: [rubric_id, criteria, overall_pass_threshold, reviewer_role]
+    properties:
+      rubric_id: {$ref: '#/$defs/rubric_id'}
+      criteria:
+        type: array
+        items:
+          type: object
+          additionalProperties: false
+          required: [name, weight, pass_threshold]
+          properties:
+            name: {$ref: '#/$defs/text'}
+            weight: {$ref: '#/$defs/fraction'}
+            pass_threshold: {$ref: '#/$defs/fraction'}
+      overall_pass_threshold: {$ref: '#/$defs/fraction'}
+      reviewer_role: {enum: [sme, manager, ld_partner]}
+      provenance: {$ref: '#/$defs/provenance'}
+  schedule:
+    type: object
+    additionalProperties: false
+    required: [employee_id, weekly_capacity, high_load_windows]
+    properties:
+      employee_id: {$ref: '#/$defs/employee_id'}
+      weekly_capacity:
+        type: array
+        items:
+          type: object
+          additionalProperties: false
+          required: [week_start, available_hours]
+          properties:
+            week_start: {$ref: '#/$defs/date'}
+            available_hours: {type: number, minimum: 0}
+      high_load_windows:
+        type: array
+        items:
+          type: object
+          additionalProperties: false
+          required: [start, end, reason, capacity_multiplier]
+          properties:
+            start: {$ref: '#/$defs/date'}
+            end: {$ref: '#/$defs/date'}
+            reason: {$ref: '#/$defs/text'}
+            capacity_multiplier: {$ref: '#/$defs/fraction'}
+      provenance: {$ref: '#/$defs/provenance'}
+  adhoc:
+    type: object
+    additionalProperties: false
+    required: [doc_id, doc_type, employee_id, case_id, content, reconciliation]
+    properties:
+      doc_id: {type: string, pattern: '^DOC-[A-Z0-9]+-[0-9]+$'}
+      doc_type: {enum: [kt_notes, meeting_notes, transcript]}
+      employee_id: {$ref: '#/$defs/employee_id'}
+      case_id: {$ref: '#/$defs/case_id'}
+      content: {$ref: '#/$defs/text'}
+      reconciliation:
+        type: object
+        additionalProperties: false
+        required: [status, matched_jd_responsibility, maps_to_jd]
+        properties:
+          status: {enum: [pending, reconciled, unmatched]}
+          matched_jd_responsibility: {type: [string, 'null']}
+          maps_to_jd: {type: boolean}
+      provenance: {$ref: '#/$defs/provenance'}

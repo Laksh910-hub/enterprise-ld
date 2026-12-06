@@ -1,0 +1,68 @@
+[
+  {
+    "rubric_id": "RUB-HANDSON",
+    "criteria": [
+      {
+        "name": "task_completion",
+        "weight": 0.5,
+        "pass_threshold": 0.6
+      },
+      {
+        "name": "correctness",
+        "weight": 0.3,
+        "pass_threshold": 0.6
+      },
+      {
+        "name": "documentation",
+        "weight": 0.2,
+        "pass_threshold": 0.5
+      }
+    ],
+    "overall_pass_threshold": 0.65,
+    "reviewer_role": "sme"
+  },
+  {
+    "rubric_id": "RUB-DEMO",
+    "reviewer_role": "manager",
+    "criteria": [
+      {
+        "name": "scenario_coverage",
+        "weight": 0.4,
+        "pass_threshold": 0.65
+      },
+      {
+        "name": "live_demo",
+        "weight": 0.4,
+        "pass_threshold": 0.7
+      },
+      {
+        "name": "tradeoff_explanation",
+        "weight": 0.2,
+        "pass_threshold": 0.6
+      }
+    ],
+    "overall_pass_threshold": 0.72
+  },
+  {
+    "rubric_id": "RUB-REVIEW",
+    "reviewer_role": "ld_partner",
+    "criteria": [
+      {
+        "name": "evidence_quality",
+        "weight": 0.4,
+        "pass_threshold": 0.65
+      },
+      {
+        "name": "review_judgement",
+        "weight": 0.35,
+        "pass_threshold": 0.7
+      },
+      {
+        "name": "followup_plan",
+        "weight": 0.25,
+        "pass_threshold": 0.6
+      }
+    ],
+    "overall_pass_threshold": 0.7
+  }
+]

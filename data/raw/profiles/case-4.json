@@ -1,0 +1,33 @@
+{
+  "case_id": "case-4-malformed",
+  "track": "onboarding",
+  "employee_id": "E-4044",
+  "as_of_date": "2026-12-07",
+  "jd": {
+    "role_title": "Data Analyst",
+    "jd_version": null,
+    "required_skills": [
+      {
+        "skill": "sql",
+        "min_level": 4,
+        "criticality": 1.0
+      }
+    ],
+    "responsibilities": []
+  },
+  "evidence": {
+    "resume_skills": [],
+    "interview_feedback": {
+      "positives": [
+        "reachable at ravi.k@example.com or +91-9876543210, Aadhaar 1234-5678-9012"
+      ],
+      "improvements": [],
+      "overall_recommendation": "strong_hire"
+    },
+    "week1_unsaid": [],
+    "appraisals": [],
+    "feedback_360": [],
+    "current_stack": [],
+    "poc_brief": null
+  }
+}

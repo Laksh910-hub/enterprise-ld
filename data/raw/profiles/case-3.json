@@ -1,0 +1,87 @@
+{
+  "case_id": "case-3-poc-shift",
+  "track": "poc_shift",
+  "employee_id": "E-3012",
+  "as_of_date": "2026-12-07",
+  "jd": {
+    "role_title": "PoC Engineer — Customer-360 on GCP",
+    "jd_version": "JD-POC-2026.11",
+    "required_skills": [
+      {
+        "skill": "bigquery",
+        "min_level": 3,
+        "criticality": 1.0
+      },
+      {
+        "skill": "dbt",
+        "min_level": 3,
+        "criticality": 1.0
+      },
+      {
+        "skill": "gcp",
+        "min_level": 3,
+        "criticality": 0.6
+      }
+    ],
+    "responsibilities": [
+      "stand up Customer-360 data model in BigQuery",
+      "demo to steering committee"
+    ]
+  },
+  "evidence": {
+    "resume_skills": [
+      {
+        "skill": "sql",
+        "level": 4
+      },
+      {
+        "skill": "python",
+        "level": 4
+      },
+      {
+        "skill": "redshift",
+        "level": 3
+      },
+      {
+        "skill": "aws",
+        "level": 4
+      },
+      {
+        "skill": "docker",
+        "level": 3
+      },
+      {
+        "skill": "backend_api",
+        "level": 3
+      },
+      {
+        "skill": "airflow",
+        "level": 2
+      }
+    ],
+    "interview_feedback": {
+      "positives": [],
+      "improvements": [],
+      "overall_recommendation": null
+    },
+    "week1_unsaid": [],
+    "appraisals": [],
+    "feedback_360": [],
+    "current_stack": [
+      "aws",
+      "redshift",
+      "python",
+      "sql"
+    ],
+    "poc_brief": {
+      "title": "Customer-360 PoC on GCP",
+      "target_platform_skills": [
+        "gcp",
+        "bigquery",
+        "dbt"
+      ],
+      "deadline_date": "2027-01-16",
+      "summary": "6-week PoC; demo to steering committee; migrate reference patterns from Redshift. Validate identity joins against a sampled baseline and document BigQuery cost by workload."
+    }
+  }
+}

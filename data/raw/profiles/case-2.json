@@ -1,0 +1,154 @@
+{
+  "case_id": "case-2-promotion",
+  "track": "promotion",
+  "employee_id": "E-2045",
+  "as_of_date": "2026-12-07",
+  "jd": {
+    "role_title": "Lead Data Engineer",
+    "jd_version": "JD-LDE-2026.1",
+    "required_skills": [
+      {
+        "skill": "airflow",
+        "min_level": 4,
+        "criticality": 1.0
+      },
+      {
+        "skill": "system_design",
+        "min_level": 4,
+        "criticality": 1.0
+      },
+      {
+        "skill": "people_mgmt",
+        "min_level": 2,
+        "criticality": 0.8
+      },
+      {
+        "skill": "mentoring",
+        "min_level": 3,
+        "criticality": 0.8
+      },
+      {
+        "skill": "gcp",
+        "min_level": 3,
+        "criticality": 0.6
+      }
+    ],
+    "responsibilities": [
+      "own pipeline architecture",
+      "run-on two juniors",
+      "on-call escalation owner"
+    ]
+  },
+  "evidence": {
+    "resume_skills": [
+      {
+        "skill": "airflow",
+        "level": 4
+      },
+      {
+        "skill": "python",
+        "level": 4
+      },
+      {
+        "skill": "aws",
+        "level": 3
+      },
+      {
+        "skill": "sql",
+        "level": 5
+      },
+      {
+        "skill": "spark",
+        "level": 4
+      },
+      {
+        "skill": "docker",
+        "level": 3
+      },
+      {
+        "skill": "system_design",
+        "level": 3
+      }
+    ],
+    "interview_feedback": {
+      "positives": [],
+      "improvements": [],
+      "overall_recommendation": null
+    },
+    "week1_unsaid": [],
+    "appraisals": [
+      {
+        "cycle": "2025-H2",
+        "rating_1to5": 4,
+        "strengths": [
+          "delivery",
+          "airflow migrations",
+          "migrated partner reconciliation feeds into restartable daily workflows"
+        ],
+        "areas": [
+          "delegation"
+        ],
+        "as_of_date": "2026-01-15"
+      },
+      {
+        "cycle": "2026-H1",
+        "rating_1to5": 4,
+        "strengths": [
+          "incident response",
+          "restored delayed settlement files from the replay queue and recorded the recovery steps"
+        ],
+        "areas": [
+          "mentoring bandwidth"
+        ],
+        "as_of_date": "2026-07-10"
+      }
+    ],
+    "feedback_360": [
+      {
+        "source_role": "peer",
+        "area": "system_design",
+        "sentiment_1to5": 4,
+        "as_of_date": "2026-07-01"
+      },
+      {
+        "source_role": "report",
+        "area": "mentoring",
+        "sentiment_1to5": 2,
+        "as_of_date": "2026-07-05"
+      }
+    ],
+    "current_stack": [],
+    "poc_brief": null,
+    "current_role_jd": {
+      "role_title": "Senior Data Engineer",
+      "jd_version": "JD-SDE-2026.2",
+      "required_skills": [
+        {
+          "skill": "airflow",
+          "min_level": 3,
+          "criticality": 1.0
+        },
+        {
+          "skill": "python",
+          "min_level": 4,
+          "criticality": 0.8
+        },
+        {
+          "skill": "sql",
+          "min_level": 4,
+          "criticality": 1.0
+        },
+        {
+          "skill": "spark",
+          "min_level": 3,
+          "criticality": 0.6
+        }
+      ],
+      "responsibilities": [
+        "operate batch ingestion workflows",
+        "review incident handoffs",
+        "maintain replay runbooks"
+      ]
+    }
+  }
+}

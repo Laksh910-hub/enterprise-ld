@@ -1,0 +1,27 @@
+{
+  "case_id": "case-1-onboarding",
+  "computed_at": "2026-12-07T10:00:00Z",
+  "as_of_date": "2026-12-07",
+
+  "gap_features": {
+    "skill_gaps": [
+      {"skill": "sql", "evidence_level": 3, "min_level": 4, "gap": 1, "criticality": 1.0, "urgency": 1.0},
+      {"skill": "dbt", "evidence_level": 0, "min_level": 2, "gap": 2, "criticality": 0.6, "urgency": 1.2},
+      {"skill": "dashboarding", "evidence_level": 0, "min_level": 2, "gap": 2, "criticality": 0.6, "urgency": 1.2}
+    ],
+    "promotion_readiness": null,
+    "stack_delta": null,
+    "ramp_up_urgency": null,
+    "week1_unsaid_delta": {"unmapped_count": 2, "avg_severity": 2.5}
+  },
+
+  "capacity_features": {
+    "weekly_capacity": [
+      {"week_start": "2026-12-07", "effective_hours": 6.0},
+      {"week_start": "2026-12-14", "effective_hours": 6.0},
+      {"week_start": "2026-12-21", "effective_hours": 1.5},
+      {"week_start": "2026-12-28", "effective_hours": 6.0}
+    ],
+    "high_load_window_count": 1
+  }
+}

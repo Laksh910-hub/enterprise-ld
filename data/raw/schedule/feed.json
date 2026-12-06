@@ -1,0 +1,137 @@
+[
+  {
+    "employee_id": "E-1001",
+    "weekly_capacity": [
+      {
+        "week_start": "2026-12-07",
+        "available_hours": 6.0
+      },
+      {
+        "week_start": "2026-12-14",
+        "available_hours": 6.0
+      },
+      {
+        "week_start": "2026-12-21",
+        "available_hours": 6.0
+      },
+      {
+        "week_start": "2026-12-28",
+        "available_hours": 6.0
+      },
+      {
+        "week_start": "2027-01-04",
+        "available_hours": 6.0
+      },
+      {
+        "week_start": "2027-01-11",
+        "available_hours": 6.0
+      },
+      {
+        "week_start": "2027-01-18",
+        "available_hours": 6.0
+      },
+      {
+        "week_start": "2027-01-25",
+        "available_hours": 6.0
+      }
+    ],
+    "high_load_windows": [
+      {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "reason": "quarter-end close",
+        "capacity_multiplier": 0.25
+      }
+    ]
+  },
+  {
+    "employee_id": "E-2045",
+    "weekly_capacity": [
+      {
+        "week_start": "2026-12-07",
+        "available_hours": 6.0
+      },
+      {
+        "week_start": "2026-12-14",
+        "available_hours": 5.0
+      },
+      {
+        "week_start": "2026-12-21",
+        "available_hours": 5.0
+      },
+      {
+        "week_start": "2026-12-28",
+        "available_hours": 4.0
+      },
+      {
+        "week_start": "2027-01-04",
+        "available_hours": 6.0
+      },
+      {
+        "week_start": "2027-01-11",
+        "available_hours": 6.0
+      },
+      {
+        "week_start": "2027-01-18",
+        "available_hours": 5.0
+      },
+      {
+        "week_start": "2027-01-25",
+        "available_hours": 6.0
+      }
+    ],
+    "high_load_windows": [
+      {
+        "start": "2027-01-04",
+        "end": "2027-01-08",
+        "reason": "pipeline on-call rotation",
+        "capacity_multiplier": 0.5
+      }
+    ]
+  },
+  {
+    "employee_id": "E-3012",
+    "weekly_capacity": [
+      {
+        "week_start": "2026-12-07",
+        "available_hours": 8.0
+      },
+      {
+        "week_start": "2026-12-14",
+        "available_hours": 8.0
+      },
+      {
+        "week_start": "2026-12-21",
+        "available_hours": 7.0
+      },
+      {
+        "week_start": "2026-12-28",
+        "available_hours": 6.0
+      },
+      {
+        "week_start": "2027-01-04",
+        "available_hours": 8.0
+      },
+      {
+        "week_start": "2027-01-11",
+        "available_hours": 10.0
+      },
+      {
+        "week_start": "2027-01-18",
+        "available_hours": 6.0
+      },
+      {
+        "week_start": "2027-01-25",
+        "available_hours": 6.0
+      }
+    ],
+    "high_load_windows": [
+      {
+        "start": "2027-01-14",
+        "end": "2027-01-16",
+        "reason": "steering committee rehearsal",
+        "capacity_multiplier": 0.75
+      }
+    ]
+  }
+]

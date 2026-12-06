@@ -1,0 +1,13 @@
+Owner A smoke test (synthetic fixtures)
+Run workspace: C:\Users\Laksh\Downloads\MTech AIML\Sem2\AAS_1\outputs\runs\owner-a-smoke-9zb37sx0
+Ingestion: {'ingested': 10}
+Routing (mock C6 decisions): {'pass': 28, 'quarantine': 1, 'pending': 0}
+DuckDB (C7 fixture in features):
+  01_employee_profiles: [["case-1-onboarding", "E-1001", "onboarding", "JD-DA-2026.3"], ["case-2-promotion", "E-2045", "promotion", "JD-LDE-2026.1"], ["case-3-poc-shift", "E-3012", "poc_shift", "JD-POC-2026.11"]]
+  02_gap_summary: [["case-1-onboarding", "dashboarding", 2, 1.2, "2026-12-07"], ["case-1-onboarding", "dbt", 2, 1.2, "2026-12-07"], ["case-1-onboarding", "sql", 1, 1.0, "2026-12-07"]]
+  03_quarantine_log: [["case-4-malformed", "2026-12-06T09:50:03Z", "consistency", ["FEEDBACK_CONTRADICTION"]], ["case-4-malformed", "2026-12-06T09:50:03Z", "feed_presence", ["FEED_MISSING"]], ["case-4-malformed", "2026-12-06T09:50:03Z", "pii", ["PII_EMAIL", "PII_PHONE", "PII_AADHAAR"]], ["case-4-malformed", "2026-12-06T09:50:03Z", "version_freshness", ["VERSION_MISSING"]]]
+ChromaDB: {'jd_documents': 4, 'module_catalogue': 16, 'rubric_templates': 3, 'poc_guides': 1}
+Ingest audit tail:
+{"connector": "adhoc", "source": "data/raw/adhoc/kt-notes-e1001.json", "bronze_path": "data/bronze/adhoc/kt-notes-e1001__20261206T095003316217Z__e34da7d0.json", "sha256": "e34da7d0889b475f94ea95f57bfd37ad164df924d0cab499ca7e5252138a85c6", "ingested_at": "2026-12-06T09:50:03Z", "status": "ingested", "attempts": 1}
+{"connector": "adhoc", "source": "data/raw/adhoc/meeting-notes-e1001.json", "bronze_path": "data/bronze/adhoc/meeting-notes-e1001__20261206T095003317812Z__25b9ba98.json", "sha256": "25b9ba9810ac93ef4fba91a8a8527d25666fc8f4547e7e9f442df127ff067df9", "ingested_at": "2026-12-06T09:50:03Z", "status": "ingested", "attempts": 1}
+{"connector": "adhoc", "source": "data/raw/adhoc/poc-guide-e3012.json", "bronze_path": "data/bronze/adhoc/poc-guide-e3012__20261206T095003319593Z__a83ceb67.json", "sha256": "a83ceb67d7b59230e50489bf31e80bad9ac6040ddd74218dff6d0d2fee65fe46", "ingested_at": "2026-12-06T09:50:03Z", "status": "ingested", "attempts": 1}

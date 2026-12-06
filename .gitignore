@@ -1,0 +1,22 @@
+# Reference project from another team
+/ld-module/
+
+# Generated pipeline data and local databases
+/data/bronze/
+/data/silver/
+/data/quarantine/
+/storage/
+
+# Smoke runs are reproducible. Keep only the text evidence linked by the report.
+/outputs/*
+!/outputs/logs/
+/outputs/logs/*
+!/outputs/logs/owner-a-smoke-9zb37sx0.txt
+
+# Local IDE and Python files
+/.idea/
+*.iml
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
